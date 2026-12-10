@@ -1,0 +1,4 @@
+*.elf
+!release/*.elf
+pulled/
+__pycache__/
